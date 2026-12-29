@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: bankapp-container
-        image: shaikmustafa/charan:db
+        image: 9502651497/bank:db
         ports:
         - containerPort: 3306
         envFrom:
