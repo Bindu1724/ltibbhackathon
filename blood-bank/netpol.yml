@@ -7,7 +7,7 @@ metadata:
 spec:
   podSelector:
     matchLabels:
-      app: nginx
+      app: bankapp
 
   policyTypes:
     - Ingress
