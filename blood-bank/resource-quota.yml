@@ -10,3 +10,4 @@ spec:
     requests.memory: 2Gi
     limits.cpu: "4"
     limits.memory: 4Gi
+    services: "5"
