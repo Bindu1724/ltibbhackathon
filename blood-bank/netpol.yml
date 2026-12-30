@@ -20,7 +20,7 @@ spec:
             matchLabels:
               app.kubernetes.io/component: ingress-nginx
             ports:
-              - protocol: TCP
+            - protocol: TCP
               port: 80
 
   egress:
