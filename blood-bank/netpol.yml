@@ -6,7 +6,7 @@ metadata:
 spec:
   podSelector:
     matchLabels:
-      app: bankapp
+      app: nginx
   policyTypes:
     - Ingress
     - Egress
@@ -18,19 +18,19 @@ spec:
             kubernetes.io/metadata.name: ingress-nginx
           podSelector:
             matchLabels:
-              app.kubernetes.io/component: controller
-      ports:
-        - protocol: TCP
-          port: 80
+              app.kubernetes.io/component: ingress-nginx
+            ports:
+              - protocol: TCP
+              port: 80
 
   egress:
     - to:
         - podSelector:
             matchLabels:
               app: bankapp-db
-      ports:
-        - protocol: TCP
-          port: 3306
+            ports:
+              - protocol: TCP
+              port: 3306
         - to:
             - namespaceSelector:
                 matchLabels:
