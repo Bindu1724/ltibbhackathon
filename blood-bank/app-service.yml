@@ -5,7 +5,7 @@ metadata:
   name: bankapp-service
 spec:
   selector:
-    app: nginx
+    app: bankapp
   ports:
     - protocol: TCP
       port: 80
