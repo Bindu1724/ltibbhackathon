@@ -9,11 +9,11 @@ spec:
     kind: Deployment
     name: bankapp-deployment
   minReplicas: 3
-  maxReplicas: 10
+  maxReplicas: 7
   metrics:
   - type: Resource
     resource:
       name: cpu
       target:
         type: Utilization
-        averageUtilization: 50
+        averageUtilization: 60
